@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- EDIT: page title (shows in the browser tab and Google results) -->
+  <title>Muhammad Glenn Valentino, Computer Scientist & Engineer</title>
+  <!-- EDIT: one sentence that shows under your title in Google -->
+  <meta name="description" content="Portfolio of Muhammad Glenn Valentino, Software Engineer based in Bali">
+
+  <!-- FONTS: to change them, pick two families on fonts.google.com, replace the link below,
+       then update --font-display and --font-text in css/style.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=Schibsted+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ SIDEBAR ============
+       Stays fixed on the left on desktop, sits on top on mobile. -->
+  <header class="side">
+    <div class="side-inner">
+      <a class="name" href="#top">
+        <!-- EDIT: your name -->
+        Muhammad Glenn Valentino
+      </a>
+      <!-- EDIT: your role, one line -->
+      <p class="role">Computer Engineer & Scientist</p>
+
+      <!-- EDIT: add, remove or rename links. href must match a section id below (id="work", etc.) -->
+      <nav class="nav" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- EDIT: availability. Delete this whole <p> if you don't want it.
+           To change the dot color, edit .status::before in style.css -->
+     
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ INTRO ============
+         The big statement. Keep it to one or two sentences about what you do and for whom. -->
+    <section class="intro">
+      <h1>Accessible tech support and digital literacy for my local community.</h1>
+    </section>
+
+    <!-- ============ WORK ============
+         To add a project: copy one whole <article class="project"> block and paste it below the last one.
+         Image tips: 3:2 ratio (for example 1200 x 800), JPG or WebP, under 300 KB. -->
+    <section id="work" class="block">
+      <h2>Selected work</h2>
+
+      <article class="project">
+        <!-- EDIT: change src to your file in the images folder, and write a real alt description -->
+        <a class="shot" href="#"><img src="images/gueegym.png" alt="A former client's website" width="1200" height="800"></a>
+        <div class="project-text">
+          <h3><a href="https://github.com/k1msajjang/Gueegym-Chatbolt">Gym Website With Integrated Chatbot.</a></h3>
+          <p class="meta">2026, Frontend,Backend,AI,API</p>
+
+          <p>The client wanted a website to increase their online visibility and make important information more accessible to a wider audience.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="#"><img src="images/bdicbot.png" alt="Swagger UI" width="1200" height="800"></a>
+        <div class="project-text">
+          <h3><a href="https://github.com/k1msajjang/bdicbot">Balai Diklat Industri Chatbot</a></h3>
+          <p class="meta">2026, Backend,AI </p>
+          <p>Developed as part of my internship at Balai Diklat Industri (BDI) Denpasar, a government institution under Indonesia's Ministry of Industry. This project reflects my hands-on experience working within a professional government institution and contributing to its digital initiatives.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="#"><img src="images/sayfile.png" alt="sayfile running in CLI" width="1200" height="800"></a>
+        <div class="project-text">
+          <h3><a href="https://github.com/k1msajjang/sayfile">sayfile File Organizer</a></h3>
+          <p class="meta">2026, CLI, Automation</p>
+          <p>A self-initiated project developed after completing CS50P to test my Python programming skills and apply the concepts and techniques I had learned in a practical application.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="block">
+      <h2>About</h2>
+      <div class="prose">
+        <!-- EDIT: write in first person, plain language. Two or three short paragraphs is enough. -->
+       <p>I’m Muhammad Glenn Valentino—a problem solver who enjoys building practical software and helping people get comfortable with technology. I stepped into this field to keep up with a fast-changing world, and I love creating tools that bring structure, organization, and discipline to everyday life. Work-wise, I do my best alongside self-driven teams that value focus and autonomy.</p>
+<p>My background includes an internship at BDI Denpasar, where I gained valuable industry experience. Outside of coding, you’ll usually find me unwinding with a playlist, a cup of tea, and some quiet downtime.</p>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============
+         Years on the left, details on the right. Copy a <div> pair to add a row, newest first. -->
+    <section id="experience" class="block">
+      <h2>Experience</h2>
+      <dl class="timeline">
+        <div>
+          <dt>2026 Aug - 2026 Dec</dt>
+          <dd><strong>Balai Diklat Industri Denpasar</strong>IT Support Internship</dd>
+        </div>
+        <div>
+          <dt>2024 - Now</dt>
+          <dd><strong>SMK TI Bali Global Badung</strong>A Student in a Renowned IT School</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="block">
+      <h2>Contact</h2>
+      <!-- EDIT: your email, in both the href (after mailto:) and the visible text -->
+      <p class="email"><a href="mailto:mglenn.valentino@gmail.com">mglenn.valentino@gmail.com</a></p>
+      <!-- EDIT: replace the # with your real profile URLs, delete any you don't use -->
+      <ul class="links">
+        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/k1msajjang" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.instagram.com/m.by__valentinoo" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </section>
+
+    <footer class="foot">
+      <!-- The year updates itself (see js/main.js). EDIT the name. -->
+      <p>&copy; <span id="year">2026</span> Muhammad Glenn Valentino </p>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
